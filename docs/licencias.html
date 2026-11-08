@@ -9,7 +9,7 @@
     <link rel="stylesheet" href="assets/css/docs.css">
     <style>
         /* ─── Tarjetas de plan ─── */
-        .plans { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 6px; }
+        .plans { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin: 6px auto 0; max-width: 760px; }
         .plan {
             background: #0d0d16; border: 1px solid rgba(255,255,255,.08);
             border-radius: 16px; padding: 24px 20px;
@@ -32,12 +32,12 @@
         .plan-items li { font-size: 13px; color: var(--text-soft); display: flex; align-items: center; gap: 9px; }
         .plan-items .chk { color: var(--neon-green); font-weight: 700; }
 
-        .plan-eq {
+        .plan-save {
             text-align: center; color: var(--text-soft); font-size: 14px;
             background: rgba(255,215,0,.05); border: 1px solid rgba(255,215,0,.14);
-            border-radius: 12px; padding: 12px 16px; margin-top: 18px;
+            border-radius: 12px; padding: 12px 16px; margin: 18px auto 0; max-width: 760px;
         }
-        .plan-eq b { color: var(--neon-gold); }
+        .plan-save b { color: var(--neon-gold); }
 
         .price-note {
             display: flex; align-items: center; gap: 14px; margin: 18px 0 0;
@@ -105,9 +105,10 @@
                 <h1>Licencias</h1>
             </div>
             <p class="doc-lead">
-                La suite profesional para tu negocio de copia: <strong>Copier</strong>,
+                La suite completa para tu negocio de copia: <strong>Copier</strong>,
                 <strong>Converter</strong>, <strong>ControlStats</strong> y el servicio
-                <strong>Observer</strong>. Elige el plan que necesites; la licencia se solicita y se
+                <strong>Observer</strong>. Un solo producto con dos formas de pago,
+                <strong>mensual</strong> o <strong>anual</strong>; la licencia se solicita y se
                 activa desde el <strong>Lanzador</strong>.
             </p>
         </header>
@@ -118,10 +119,10 @@
                 <section id="planes" class="doc-section reveal">
                     <h2>Planes</h2>
                     <div class="doc-rule"></div>
-                    <p>Precios en <strong>CUP</strong>, mensual o anual seg&uacute;n el plan.</p>
+                    <p>Precios en <strong>CUP</strong>. Elige c&oacute;mo pagar: ambos planes incluyen toda la suite.</p>
                     <div class="plans">
                         <div class="plan">
-                            <div class="plan-name">B&aacute;sico</div>
+                            <div class="plan-name">Mensual</div>
                             <div class="plan-price">1 000</div>
                             <div class="plan-cur">CUP</div>
                             <div class="plan-period">por mes</div>
@@ -134,31 +135,8 @@
                         </div>
 
                         <div class="plan featured">
-                            <div class="plan-name">Est&aacute;ndar</div>
+                            <div class="plan-name">Anual</div>
                             <div class="plan-price">6 000</div>
-                            <div class="plan-cur">CUP</div>
-                            <div class="plan-period">por a&ntilde;o</div>
-                            <ul class="plan-items">
-                                <li><span class="chk">&#10003;</span> Copier</li>
-                                <li><span class="chk">&#10003;</span> Converter</li>
-                                <li><span class="chk">&#10003;</span> ControlStats</li>
-                            </ul>
-                        </div>
-
-                        <div class="plan">
-                            <div class="plan-name">Observer</div>
-                            <div class="plan-price">4 000</div>
-                            <div class="plan-cur">CUP</div>
-                            <div class="plan-period">por a&ntilde;o</div>
-                            <ul class="plan-items">
-                                <li><span class="chk">&#10003;</span> Observer</li>
-                                <li><span class="chk">&#10003;</span> ControlStats</li>
-                            </ul>
-                        </div>
-
-                        <div class="plan">
-                            <div class="plan-name">Profesional</div>
-                            <div class="plan-price">10 000</div>
                             <div class="plan-cur">CUP</div>
                             <div class="plan-period">por a&ntilde;o</div>
                             <ul class="plan-items">
@@ -170,8 +148,8 @@
                         </div>
                     </div>
 
-                    <div class="plan-eq">
-                        <b>Est&aacute;ndar</b> (6 000) + <b>Observer</b> (4 000) = <b>Profesional</b> (10 000). La suite completa.
+                    <div class="plan-save">
+                        El plan <b>Anual</b> (6 000) te ahorra <b>6 000 CUP</b> frente a 12 meses del plan <b>Mensual</b> (12 000).
                     </div>
 
                     <div class="price-note">
@@ -191,7 +169,7 @@
                         <li>Nombre y apellidos</li>
                         <li>Celular</li>
                         <li>Identificador <b>(en texto, no foto)</b></li>
-                        <li>Plan que desea <span style="color:var(--text-muted)">(B&aacute;sico, Est&aacute;ndar, Observer o Profesional)</span></li>
+                        <li>Plan que desea <span style="color:var(--text-muted)">(Mensual o Anual)</span></li>
                         <li>Comprobante de la transferencia bancaria</li>
                     </ul>
                     <h3>C&oacute;mo se activa</h3>
