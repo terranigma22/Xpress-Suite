@@ -38,8 +38,8 @@ Este repositorio aloja la documentación oficial de Xpress Suite en español:
 
 | Archivo | Descarga |
 |---------|----------|
-| **XpressSuiteSetup.v3.0.0.zip** | [**Descargar instalador completo**](https://github.com/terranigma22/Xpress-Suite/releases/download/Xpress-Suite/XpressSuiteSetup.v3.0.0.zip) (~146 MB) |
-| XpressSuiteUpdate.v3.0.1.zip | [Descargar](https://github.com/terranigma22/Xpress-Suite/releases/download/Xpress-Suite/XpressSuiteUpdate.v3.0.1.zip) (~4 MB) |
+| **XpressSuiteSetup.v4.0.0.zip** | [**Descargar instalador completo**](https://github.com/terranigma22/Xpress-Suite/releases/download/Xpress-Suite/XpressSuiteSetup.v4.0.0.zip) (~160 MB) |
+<!-- | XpressSuiteUpdate.v3.0.1.zip | [Descargar](https://github.com/terranigma22/Xpress-Suite/releases/download/Xpress-Suite/XpressSuiteUpdate.v3.0.1.zip) (~4 MB) | -->
 
 > Solo necesitas el instalador completo y la última actualización. No hace falta instalar todas las actualizaciones en orden.
 
